@@ -33,8 +33,8 @@ Everything lives in one file per platform.
 ## Installation
 
 ```bash
-git clone https://github.com/aycodewith-tech/arils.git
-cd arils
+git clone https://github.com/aycodewith-tech/arils-termux.git
+cd arils-termux
 
 python3 -m venv .venv
 source .venv/bin/activate
